@@ -153,3 +153,6 @@ CREATE INDEX idx_passenger_booking ON passengers(booking_id);
 CREATE INDEX idx_payment_booking ON payments(booking_id);
 CREATE INDEX idx_schedule_classes ON schedule_classes(schedule_id);
 CREATE INDEX idx_ticket_class ON ticket_classes(class_code);
+
+INSERT INTO users (username, email, password, full_name, phone, role) 
+VALUES ('admin', 'admin@byahisla.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'System Administrator', '09123456789', 'admin');
