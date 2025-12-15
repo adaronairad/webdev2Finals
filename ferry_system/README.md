@@ -2,6 +2,10 @@
 
 A comprehensive ferry booking and management system built with HTML, Tailwind CSS, JavaScript, PHP, and MySQL on XAMPP. Designed for ferry operators across Mindanao.
 
+## ADMIN CREDENTIALS
+Email: admin@byahisla.com
+Password: password123
+
 ## Features
 
 ### User Features
@@ -32,7 +36,6 @@ A comprehensive ferry booking and management system built with HTML, Tailwind CS
 
 ### System Features
 - **MySQL Database** - Comprehensive relational database schema
-- **Ticket Availability Control** - Prevent overbooking with real-time seat tracking
 - **Automatic Seat Restoration** - Seats restored when bookings are cancelled
 - **Multi-Tier Pricing** - Different prices for different ticket classes
 - **Responsive Design** - Works on all devices (Mobile, Tablet, Desktop)
@@ -52,48 +55,6 @@ A comprehensive ferry booking and management system built with HTML, Tailwind CS
 - **passengers** - Passenger details per booking
 - **payments** - Payment transaction history
 
-## Project Structure
-
-```
-ferry_system/
-├── index.php                          # Home page
-├── logout.php                         # Logout script
-├── assets/
-│   ├── css/
-│   │   └── style.css                 # Custom styles
-│   ├── js/
-│   │   ├── main.js                   # Main JavaScript
-│   │   └── booking.js                # Booking page script
-│   └── images/                       # Image assets
-├── database/
-│   └── schema.sql                    # Complete database schema
-├── includes/
-│   ├── navbar.php                    # Navigation bar
-│   └── footer.php                    # Footer component
-├── pages/
-│   ├── login.php                     # User login
-│   ├── register.php                  # User registration
-│   ├── booking.php                   # Search and book trips
-│   ├── trip_details.php              # Trip information page
-│   ├── passenger_form.php            # Passenger details form
-│   ├── confirmation.php              # Booking confirmation
-│   ├── checkout.php                  # Payment page
-│   ├── payment_success.php           # Payment confirmation
-│   ├── my_bookings.php               # User bookings list
-│   ├── profile.php                   # User profile management
-│   └── admin/
-│       ├── dashboard.php             # Admin dashboard
-│       ├── manage_ferries.php        # Ferry management
-│       ├── manage_routes.php         # Route management
-│       ├── manage_schedules.php      # Schedule management
-│       ├── manage_reservations.php   # Reservation management
-│       ├── manage_users.php          # User management
-│       └── reports.php               # Reports and analytics
-└── php/
-    ├── config.php                    # Database configuration
-    ├── functions.php                 # Core business logic
-    └── api.php                       # API endpoints
-```
 
 ## Installation & Setup
 
@@ -123,16 +84,6 @@ define('DB_NAME', 'ferry_system');
 1. Start Apache and MySQL from XAMPP Control Panel
 2. Open browser: `http://localhost/ferry_system`
 
-## Default Admin Account
-
-Create an admin account by running this SQL in phpMyAdmin:
-
-```sql
-INSERT INTO users (username, email, password, full_name, phone, role) 
-VALUES ('admin', 'admin@ferrysystem.com', '$2y$10$YOUR_HASHED_PASSWORD', 'Admin User', '+1-555-0000', 'admin');
-```
-
-To hash a password, use: `echo password_hash("yourpassword", PASSWORD_BCRYPT);`
 
 ## Security Features
 
@@ -241,34 +192,3 @@ The system supports:
 5. Monitor reservations
 6. Generate reports
 7. Manage users
-
-## Troubleshooting
-
-### Database Connection Error
-- Ensure MySQL is running in XAMPP
-- Verify credentials in `php/config.php`
-- Check database exists: `ferry_system`
-
-### Page Not Found
-- Ensure Apache is running
-- Check URL is: `http://localhost/ferry_system`
-- Verify all files are in correct directories
-
-### Login Issues
-- Clear browser cache and cookies
-- Verify user exists in database
-- Check password is correct
-
-
-## Future Enhancements
-
-- [*] Email notifications for bookings
-- [ ] SMS confirmations
-- [ ] PDF ticket downloads
-- [ ] Seat selection UI
-- [ ] Multi-language support
-- [ ] Mobile app
-- [ ] Advanced analytics dashboard
-- [*] Integration with payment gateways
-- [ ] Cancellation and refund automation
-- [ ] Real-time seat availability updates
